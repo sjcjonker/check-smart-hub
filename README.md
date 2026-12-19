@@ -163,3 +163,9 @@ CI covers Python 3.10 through 3.14. See [docs/RELEASE.md](docs/RELEASE.md) and
 notes. Enrollment never deploys the plugin or changes Nagios configuration.
 
 Licensed under GPL-3.0-or-later; see [LICENSE](LICENSE).
+
+## Upstream references
+
+- [Philips Hue developer portal](https://developers.meethue.com/)
+- [Somfy TaHoma Developer Mode](https://github.com/Somfy-Developer/Somfy-TaHoma-Developer-Mode)
+- [DIRIGERA community API client](https://github.com/Leggin/dirigera) (unofficial reference, not a runtime dependency).
