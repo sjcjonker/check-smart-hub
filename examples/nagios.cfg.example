@@ -1,7 +1,7 @@
 # Shared command: define once in your Nagios commands file.
 define command {
     command_name check_smart_hub
-    command_line /usr/bin/python3 /usr/local/lib/nagios/plugins/check_smart_hub.py --config '$_HOSTKEYFILE$' --mode '$ARG1$'
+    command_line /usr/local/lib/nagios/plugins/check_smart_hub.py --config '$_HOSTKEYFILE$' --mode '$ARG1$'
 }
 
 # Each host has its own private JSON configuration.

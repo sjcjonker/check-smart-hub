@@ -25,7 +25,7 @@ monitoring server as root. No cloud credentials or SSH access are required.
 
 ```sh
 sudo install -d -o root -g nagios -m 0750 /etc/nagios4/private
-sudo python3 scripts/setup-smart-hub.py --provider hue --host 192.0.2.10
+sudo ./scripts/setup-smart-hub.py --provider hue --host 192.0.2.10
 ```
 
 The default files are `/etc/nagios4/private/smart-hubs/hue-bridge.json`,
@@ -50,7 +50,7 @@ Example JSON files are templates, not working credentials; never commit live fil
 ## Nagios invocation
 
 ```sh
-sudo -u nagios python3 check_smart_hub.py \
+sudo -u nagios ./check_smart_hub.py \
   --config /etc/nagios4/private/smart-hubs/hue-bridge.json --mode hue-backup
 ```
 
@@ -58,7 +58,7 @@ sudo -u nagios python3 check_smart_hub.py \
 # Shared command: define once in your Nagios commands file.
 define command {
     command_name check_hue_backup
-    command_line /usr/bin/python3 /usr/local/lib/nagios/plugins/check_smart_hub.py --config '$_HOSTKEYFILE$' --mode hue-backup
+    command_line /usr/local/lib/nagios/plugins/check_smart_hub.py --config '$_HOSTKEYFILE$' --mode hue-backup
 }
 
 # Each host has its own private JSON configuration.

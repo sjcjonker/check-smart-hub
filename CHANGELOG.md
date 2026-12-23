@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.1
+
+- Administrative maintenance: document direct execution of the monitoring and enrollment scripts and align the Nagios command example. No monitoring or enrollment behavior changes.
+
 ## 1.2.0 - 2026-11-20
 
 - Add consistent `hue-`, `ikea-` and `somfy-` prefixed `hub`, `devices`,
